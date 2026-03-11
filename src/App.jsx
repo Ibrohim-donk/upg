@@ -9,7 +9,7 @@ import { FooterWithSocialLinks } from './pages/Footer'
 
 const App = () => {
   return (
-    <div>
+    <div className='bg-white dark:bg-black dark:text-white'>
       <Routes>
         <Route path='/' element={<Layout/>}>
         <Route path='/' element={<Products/>}/>

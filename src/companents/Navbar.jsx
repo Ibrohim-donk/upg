@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import {
   Navbar,
   MobileNav,
@@ -16,6 +16,11 @@ export function StickyNavbar() {
   const translation = (lang) => {
     i18n.changeLanguage(lang);
   };
+  const [isDark, setIsDark] = useState(false)
+
+  function darkMode (){
+    document.body.classList.toggle("dark")
+  }
 
   React.useEffect(() => {
     window.addEventListener(
@@ -70,8 +75,8 @@ export function StickyNavbar() {
   );
 
   return (
-    <div className=" -m-6 max-h-[768px] overflow-scroll mt-3 rounded-xl w-5/6 mx-auto">
-      <Navbar className="sticky top-0 z-10 h-max max-w-full rounded-none px-4 py-2 lg:px-8 lg:py-4">
+    <div className="-m-6 max-h-[768px] overflow-scroll mt-3 rounded-xl w-5/6 mx-auto">
+      <Navbar className=" bg-white dark:bg-black sticky top-0 z-10 h-max max-w-full rounded-none px-4 py-2 lg:px-8 lg:py-4">
         <div className="flex items-center justify-between text-blue-gray-900">
           <img src="https://files.ox-sys.com/cache/original/image/d7/3d/17/d73d17452d7c7cd96e0f7e1e486fbb64538e33e4a91e9ef39b80a2603bcb2c31.png" alt="" />
           <div className="flex items-center gap-4">
@@ -94,6 +99,7 @@ export function StickyNavbar() {
               <div className="ml-5">
                 <button className="mr-3" onClick={() => translation("en")}>EN</button>
                 <button onClick={() => translation("uz")}>UZ</button>
+                <button onClick={darkMode}>{isDark ? "Let" : "Dark"} Mode</button>
               </div>
             </div>
             <IconButton

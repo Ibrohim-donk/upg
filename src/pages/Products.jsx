@@ -53,8 +53,8 @@ const Products = () => {
 
   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-4 mt-10">
     {data.map((product) => (
-      <Card key={product.id} className="w-full max-w-sm mx-auto flex flex-col justify-between">
-        
+      <Card key={product.id} className="w-full max-w-sm mx-auto flex flex-col bg-white dark:bg-black justify-between">
+
         <CardHeader shadow={false} floated={false} className="h-60 sm:h-72">
           <img
             src={product.img}
