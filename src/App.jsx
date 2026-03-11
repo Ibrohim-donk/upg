@@ -1,11 +1,10 @@
 import { Navbar } from '@material-tailwind/react'
-import React from 'react'
+
 import { Route, Routes } from 'react-router-dom'
 import Layout from './pages/Layout'
-import { CarouselDefault } from './pages/Corusel'
+
 import Products from './pages/Products'
 import Moreinfo from './pages/MoreInfo'
-import { FooterWithSocialLinks } from './pages/Footer'
 
 const App = () => {
   return (
